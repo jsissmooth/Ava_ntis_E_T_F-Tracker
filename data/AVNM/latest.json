@@ -1,41 +1,41 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "ticker": "AVNM",
   "holdings": [
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -43,8 +43,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -52,17 +52,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -70,8 +70,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -79,44 +79,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -124,8 +124,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -133,17 +133,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -151,8 +151,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -160,44 +160,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -205,8 +205,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -214,17 +214,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -232,8 +232,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -241,44 +241,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -286,8 +286,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -295,17 +295,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -313,8 +313,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -322,44 +322,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -367,8 +367,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -376,17 +376,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -394,8 +394,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -403,44 +403,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -448,8 +448,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -457,17 +457,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -475,8 +475,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -484,44 +484,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -529,8 +529,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -538,17 +538,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -556,8 +556,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -565,44 +565,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -610,8 +610,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -619,17 +619,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -637,8 +637,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -646,44 +646,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -691,8 +691,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -700,17 +700,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -718,8 +718,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -727,44 +727,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -772,8 +772,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -781,17 +781,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -799,8 +799,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -808,44 +808,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -853,8 +853,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -862,17 +862,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -880,8 +880,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -889,44 +889,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -934,8 +934,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -943,17 +943,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -961,8 +961,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -970,44 +970,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -1015,8 +1015,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -1024,17 +1024,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -1042,8 +1042,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -1051,44 +1051,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -1096,8 +1096,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -1105,17 +1105,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -1123,8 +1123,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -1132,44 +1132,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -1177,8 +1177,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -1186,17 +1186,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -1204,8 +1204,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -1213,44 +1213,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -1258,8 +1258,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -1267,17 +1267,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -1285,8 +1285,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -1294,44 +1294,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -1339,8 +1339,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -1348,17 +1348,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -1366,8 +1366,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -1375,44 +1375,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -1420,8 +1420,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -1429,17 +1429,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -1447,8 +1447,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -1456,44 +1456,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -1501,8 +1501,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -1510,17 +1510,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -1528,8 +1528,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -1537,44 +1537,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -1582,8 +1582,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -1591,17 +1591,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -1609,8 +1609,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -1618,44 +1618,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -1663,8 +1663,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -1672,17 +1672,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -1690,8 +1690,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -1699,44 +1699,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -1744,8 +1744,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -1753,17 +1753,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -1771,8 +1771,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -1780,44 +1780,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -1825,8 +1825,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -1834,17 +1834,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -1852,8 +1852,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -1861,44 +1861,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -1906,8 +1906,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -1915,17 +1915,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -1933,8 +1933,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -1942,44 +1942,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -1987,8 +1987,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -1996,17 +1996,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -2014,8 +2014,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -2023,44 +2023,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -2068,8 +2068,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -2077,17 +2077,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -2095,8 +2095,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -2104,44 +2104,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -2149,8 +2149,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -2158,17 +2158,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -2176,8 +2176,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -2185,44 +2185,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -2230,8 +2230,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -2239,17 +2239,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -2257,8 +2257,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -2266,44 +2266,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -2311,8 +2311,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -2320,17 +2320,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -2338,8 +2338,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -2347,44 +2347,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -2392,8 +2392,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -2401,17 +2401,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -2419,8 +2419,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -2428,44 +2428,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -2473,8 +2473,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -2482,17 +2482,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -2500,8 +2500,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -2509,44 +2509,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -2554,8 +2554,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -2563,17 +2563,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -2581,8 +2581,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -2590,44 +2590,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -2635,8 +2635,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -2644,17 +2644,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -2662,8 +2662,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -2671,44 +2671,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -2716,8 +2716,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -2725,17 +2725,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -2743,8 +2743,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -2752,44 +2752,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -2797,8 +2797,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -2806,17 +2806,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -2824,8 +2824,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -2833,44 +2833,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -2878,8 +2878,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -2887,17 +2887,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -2905,8 +2905,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -2914,44 +2914,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -2959,8 +2959,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -2968,17 +2968,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -2986,8 +2986,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -2995,44 +2995,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -3040,8 +3040,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -3049,17 +3049,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -3067,8 +3067,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -3076,44 +3076,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -3121,8 +3121,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -3130,17 +3130,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -3148,8 +3148,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -3157,44 +3157,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -3202,8 +3202,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -3211,17 +3211,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -3229,8 +3229,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -3238,44 +3238,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -3283,8 +3283,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -3292,17 +3292,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -3310,8 +3310,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -3319,44 +3319,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -3364,8 +3364,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -3373,17 +3373,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -3391,8 +3391,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -3400,44 +3400,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -3445,8 +3445,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -3454,17 +3454,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -3472,8 +3472,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -3481,44 +3481,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -3526,8 +3526,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -3535,17 +3535,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -3553,8 +3553,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -3562,44 +3562,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -3607,8 +3607,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -3616,17 +3616,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -3634,8 +3634,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -3643,44 +3643,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -3688,8 +3688,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -3697,17 +3697,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -3715,8 +3715,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -3724,44 +3724,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -3769,8 +3769,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -3778,17 +3778,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -3796,8 +3796,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -3805,44 +3805,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -3850,8 +3850,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -3859,17 +3859,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -3877,8 +3877,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -3886,44 +3886,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -3931,8 +3931,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -3940,17 +3940,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -3958,8 +3958,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -3967,44 +3967,44 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     },
     {
       "ticker": "AVDE",
       "name": "AVANTIS INTERNATIONAL EQUITY E AVANTIS INTERNATIONAL EQUITY",
       "identifier": "025072703",
-      "pct_of_fund": 40.67,
-      "quantity": 4461734.0,
-      "market_value": 386743103.12,
+      "pct_of_fund": 40.86,
+      "quantity": 4465442.0,
+      "market_value": 390234976.38,
       "sector": ""
     },
     {
       "ticker": "AVIV",
       "name": "AVANTIS INTERNATIONAL LARGE CA AVANTIS INTL LRG CAP VAL ETF",
       "identifier": "025072364",
-      "pct_of_fund": 20.79,
-      "quantity": 2551726.0,
-      "market_value": 197656695.96,
+      "pct_of_fund": 20.88,
+      "quantity": 2553802.0,
+      "market_value": 199451936.2,
       "sector": ""
     },
     {
       "ticker": "AVEM",
       "name": "AVANTIS EMERGING MARKETS EQUIT AVANTIS EMERGING MARKETS EQ",
       "identifier": "025072604",
-      "pct_of_fund": 18.03,
-      "quantity": 2030775.0,
-      "market_value": 171397410.0,
+      "pct_of_fund": 17.85,
+      "quantity": 2032435.0,
+      "market_value": 170460323.45,
       "sector": ""
     },
     {
       "ticker": "AVES",
       "name": "AVANTIS EMERGING MARKETS VALUE AVANTIS EMERGING MARKETS VAL",
       "identifier": "025072372",
-      "pct_of_fund": 9.46,
-      "quantity": 1518701.0,
-      "market_value": 89952660.23,
+      "pct_of_fund": 9.36,
+      "quantity": 1519885.0,
+      "market_value": 89414834.55,
       "sector": ""
     },
     {
@@ -4012,8 +4012,8 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL S/C VALUE ETF",
       "identifier": "025072802",
       "pct_of_fund": 6.12,
-      "quantity": 575272.0,
-      "market_value": 58165751.92,
+      "quantity": 575588.0,
+      "market_value": 58468229.04,
       "sector": ""
     },
     {
@@ -4021,17 +4021,17 @@
       "name": "AVANTIS INTERNATIONAL SMALL CA AVANTIS INTL SM CAP EQ ETF",
       "identifier": "025072190",
       "pct_of_fund": 2.58,
-      "quantity": 332382.0,
-      "market_value": 24506524.86,
+      "quantity": 332814.0,
+      "market_value": 24684814.38,
       "sector": ""
     },
     {
       "ticker": "AVEE",
       "name": "AVANTIS EMERGING MARKETS SMALL AVANTIS EM MKT SM CAP EQ ETF",
       "identifier": "025072141",
-      "pct_of_fund": 2.27,
-      "quantity": 355856.0,
-      "market_value": 21568432.16,
+      "pct_of_fund": 2.25,
+      "quantity": 356240.0,
+      "market_value": 21452772.8,
       "sector": ""
     },
     {
@@ -4039,8 +4039,8 @@
       "name": "SSC GOVERNMENT MM GVMXX",
       "identifier": "7839989D1",
       "pct_of_fund": 0.09,
-      "quantity": 873062.0,
-      "market_value": 873062.14,
+      "quantity": 876411.0,
+      "market_value": 876410.74,
       "sector": ""
     },
     {
@@ -4048,8 +4048,8 @@
       "name": "US DOLLAR",
       "identifier": "999USDZ92",
       "pct_of_fund": 0.0,
-      "quantity": 3349.0,
-      "market_value": 3348.6,
+      "quantity": 1954.0,
+      "market_value": 1954.16,
       "sector": ""
     }
   ]
