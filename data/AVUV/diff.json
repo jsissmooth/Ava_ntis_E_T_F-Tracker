@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "ticker": "AVUV",
-  "prior_date": "2026-12-15",
+  "prior_date": "2026-12-16",
   "diff": [
     {
       "ticker": "ALGT",
@@ -9,13 +9,13 @@
       "identifier": "01748X102",
       "sector": "",
       "status": "changed",
-      "quantity_today": 1601115.0,
-      "quantity_prior": 1599639.0,
-      "quantity_pct_change": 0.0923,
-      "pct_of_fund_today": 0.48,
-      "pct_of_fund_prior": 0.5,
-      "pct_of_fund_change": -0.02,
-      "market_value_today": 143139681.0
+      "quantity_today": 1601682.0,
+      "quantity_prior": 1601115.0,
+      "quantity_pct_change": 0.0354,
+      "pct_of_fund_today": 0.47,
+      "pct_of_fund_prior": 0.48,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 138521467.77
     },
     {
       "ticker": "ANF",
@@ -26,10 +26,10 @@
       "quantity_today": 1506221.0,
       "quantity_prior": 1506221.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": 0.89,
-      "pct_of_fund_prior": 0.88,
-      "pct_of_fund_change": 0.01,
-      "market_value_today": 263091622.07
+      "pct_of_fund_today": 0.92,
+      "pct_of_fund_prior": 0.89,
+      "pct_of_fund_change": 0.03,
+      "market_value_today": 273785791.17
     },
     {
       "ticker": "ARCB",
@@ -37,13 +37,13 @@
       "identifier": "03937C105",
       "sector": "",
       "status": "changed",
-      "quantity_today": 1273437.0,
-      "quantity_prior": 1272177.0,
-      "quantity_pct_change": 0.099,
-      "pct_of_fund_today": 0.51,
-      "pct_of_fund_prior": 0.53,
-      "pct_of_fund_change": -0.02,
-      "market_value_today": 151144237.53
+      "quantity_today": 1273920.0,
+      "quantity_prior": 1273437.0,
+      "quantity_pct_change": 0.0379,
+      "pct_of_fund_today": 0.5,
+      "pct_of_fund_prior": 0.51,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 149570947.2
     },
     {
       "ticker": "AROC",
@@ -51,13 +51,13 @@
       "identifier": "03957W106",
       "sector": "",
       "status": "changed",
-      "quantity_today": 5991926.0,
-      "quantity_prior": 5985086.0,
-      "quantity_pct_change": 0.1143,
-      "pct_of_fund_today": 0.53,
-      "pct_of_fund_prior": 0.52,
+      "quantity_today": 5994537.0,
+      "quantity_prior": 5991926.0,
+      "quantity_pct_change": 0.0436,
+      "pct_of_fund_today": 0.54,
+      "pct_of_fund_prior": 0.53,
       "pct_of_fund_change": 0.01,
-      "market_value_today": 155370641.18
+      "market_value_today": 159154957.35
     },
     {
       "ticker": "ASO",
@@ -65,13 +65,13 @@
       "identifier": "00402L107",
       "sector": "",
       "status": "changed",
-      "quantity_today": 2509785.0,
-      "quantity_prior": 2506671.0,
-      "quantity_pct_change": 0.1242,
-      "pct_of_fund_today": 0.48,
+      "quantity_today": 2510989.0,
+      "quantity_prior": 2509785.0,
+      "quantity_pct_change": 0.048,
+      "pct_of_fund_today": 0.49,
       "pct_of_fund_prior": 0.48,
-      "pct_of_fund_change": 0.0,
-      "market_value_today": 143007549.3
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 144884065.3
     },
     {
       "ticker": "AX",
@@ -79,13 +79,13 @@
       "identifier": "05465C100",
       "sector": "",
       "status": "changed",
-      "quantity_today": 1812198.0,
-      "quantity_prior": 1810740.0,
-      "quantity_pct_change": 0.0805,
-      "pct_of_fund_today": 0.46,
-      "pct_of_fund_prior": 0.47,
-      "pct_of_fund_change": -0.01,
-      "market_value_today": 136222923.66
+      "quantity_today": 1812779.0,
+      "quantity_prior": 1812198.0,
+      "quantity_pct_change": 0.0321,
+      "pct_of_fund_today": 0.47,
+      "pct_of_fund_prior": 0.46,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 138242526.54
     },
     {
       "ticker": "BC",
@@ -93,13 +93,13 @@
       "identifier": "117043109",
       "sector": "",
       "status": "changed",
-      "quantity_today": 2153383.0,
-      "quantity_prior": 2150485.0,
-      "quantity_pct_change": 0.1348,
-      "pct_of_fund_today": 0.48,
-      "pct_of_fund_prior": 0.49,
-      "pct_of_fund_change": -0.01,
-      "market_value_today": 142037142.68
+      "quantity_today": 2154503.0,
+      "quantity_prior": 2153383.0,
+      "quantity_pct_change": 0.052,
+      "pct_of_fund_today": 0.49,
+      "pct_of_fund_prior": 0.48,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 145127322.08
     },
     {
       "ticker": "CAKE",
@@ -107,13 +107,13 @@
       "identifier": "163072101",
       "sector": "",
       "status": "changed",
-      "quantity_today": 1642370.0,
-      "quantity_prior": 1639904.0,
-      "quantity_pct_change": 0.1504,
-      "pct_of_fund_today": 0.51,
-      "pct_of_fund_prior": 0.52,
-      "pct_of_fund_change": -0.01,
-      "market_value_today": 151984919.8
+      "quantity_today": 1643350.0,
+      "quantity_prior": 1642370.0,
+      "quantity_pct_change": 0.0597,
+      "pct_of_fund_today": 0.53,
+      "pct_of_fund_prior": 0.51,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 156315452.0
     },
     {
       "ticker": "CBT",
@@ -121,27 +121,27 @@
       "identifier": "127055101",
       "sector": "",
       "status": "changed",
-      "quantity_today": 3098677.0,
-      "quantity_prior": 3095599.0,
-      "quantity_pct_change": 0.0994,
-      "pct_of_fund_today": 0.68,
+      "quantity_today": 3099874.0,
+      "quantity_prior": 3098677.0,
+      "quantity_pct_change": 0.0386,
+      "pct_of_fund_today": 0.67,
       "pct_of_fund_prior": 0.68,
-      "pct_of_fund_change": 0.0,
-      "market_value_today": 199988613.58
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 199011910.8
     },
     {
       "ticker": "CHRD",
       "name": "CHORD ENERGY CORP COMMON STOCK",
       "identifier": "674215207",
       "sector": "",
-      "status": "added",
-      "quantity_today": 1170704.0,
-      "quantity_prior": null,
-      "quantity_pct_change": null,
+      "status": "changed",
+      "quantity_today": 1173126.0,
+      "quantity_prior": 1170704.0,
+      "quantity_pct_change": 0.2069,
       "pct_of_fund_today": 0.45,
-      "pct_of_fund_prior": null,
-      "pct_of_fund_change": null,
-      "market_value_today": 132453450.56
+      "pct_of_fund_prior": 0.45,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 134886027.48
     },
     {
       "ticker": "CNO",
@@ -149,13 +149,13 @@
       "identifier": "12621E103",
       "sector": "",
       "status": "changed",
-      "quantity_today": 3260282.0,
-      "quantity_prior": 3257708.0,
-      "quantity_pct_change": 0.079,
-      "pct_of_fund_today": 0.55,
-      "pct_of_fund_prior": 0.54,
-      "pct_of_fund_change": 0.01,
-      "market_value_today": 161318753.36
+      "quantity_today": 3261269.0,
+      "quantity_prior": 3260282.0,
+      "quantity_pct_change": 0.0303,
+      "pct_of_fund_today": 0.54,
+      "pct_of_fund_prior": 0.55,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 161595878.95
     },
     {
       "ticker": "CNX",
@@ -163,13 +163,13 @@
       "identifier": "12653C108",
       "sector": "",
       "status": "changed",
-      "quantity_today": 5384705.0,
-      "quantity_prior": 5376965.0,
-      "quantity_pct_change": 0.1439,
-      "pct_of_fund_today": 0.59,
+      "quantity_today": 5387701.0,
+      "quantity_prior": 5384705.0,
+      "quantity_pct_change": 0.0556,
+      "pct_of_fund_today": 0.57,
       "pct_of_fund_prior": 0.59,
-      "pct_of_fund_change": 0.0,
-      "market_value_today": 173225959.85
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 168635041.3
     },
     {
       "ticker": "CROX",
@@ -181,9 +181,9 @@
       "quantity_prior": 1469985.0,
       "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0.71,
-      "pct_of_fund_prior": 0.74,
-      "pct_of_fund_change": -0.03,
-      "market_value_today": 208928968.05
+      "pct_of_fund_prior": 0.71,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 210898747.95
     },
     {
       "ticker": "DXC",
@@ -191,13 +191,13 @@
       "identifier": "23355L106",
       "sector": "",
       "status": "changed",
-      "quantity_today": 11632773.0,
-      "quantity_prior": 11616393.0,
-      "quantity_pct_change": 0.141,
-      "pct_of_fund_today": 0.54,
-      "pct_of_fund_prior": 0.55,
+      "quantity_today": 11639227.0,
+      "quantity_prior": 11632773.0,
+      "quantity_pct_change": 0.0555,
+      "pct_of_fund_today": 0.53,
+      "pct_of_fund_prior": 0.54,
       "pct_of_fund_change": -0.01,
-      "market_value_today": 160764922.86
+      "market_value_today": 157595133.58
     },
     {
       "ticker": "ESNT",
@@ -205,13 +205,13 @@
       "identifier": "G3198U102",
       "sector": "",
       "status": "changed",
-      "quantity_today": 2782897.0,
-      "quantity_prior": 2781421.0,
-      "quantity_pct_change": 0.0531,
+      "quantity_today": 2783471.0,
+      "quantity_prior": 2782897.0,
+      "quantity_pct_change": 0.0206,
       "pct_of_fund_today": 0.58,
-      "pct_of_fund_prior": 0.57,
-      "pct_of_fund_change": 0.01,
-      "market_value_today": 171231652.41
+      "pct_of_fund_prior": 0.58,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 172770044.97
     },
     {
       "ticker": "EXP",
@@ -219,13 +219,13 @@
       "identifier": "26969P108",
       "sector": "",
       "status": "changed",
-      "quantity_today": 1059624.0,
-      "quantity_prior": 1057500.0,
-      "quantity_pct_change": 0.2009,
-      "pct_of_fund_today": 0.61,
-      "pct_of_fund_prior": 0.63,
-      "pct_of_fund_change": -0.02,
-      "market_value_today": 179002282.32
+      "quantity_today": 1060457.0,
+      "quantity_prior": 1059624.0,
+      "quantity_pct_change": 0.0786,
+      "pct_of_fund_today": 0.6,
+      "pct_of_fund_prior": 0.61,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 177265992.12
     },
     {
       "ticker": "GATX",
@@ -233,13 +233,13 @@
       "identifier": "361448103",
       "sector": "",
       "status": "changed",
-      "quantity_today": 1858956.0,
-      "quantity_prior": 1856202.0,
-      "quantity_pct_change": 0.1484,
-      "pct_of_fund_today": 1.11,
-      "pct_of_fund_prior": 1.13,
-      "pct_of_fund_change": -0.02,
-      "market_value_today": 328217271.36
+      "quantity_today": 1860027.0,
+      "quantity_prior": 1858956.0,
+      "quantity_pct_change": 0.0576,
+      "pct_of_fund_today": 1.08,
+      "pct_of_fund_prior": 1.11,
+      "pct_of_fund_change": -0.03,
+      "market_value_today": 319701440.76
     },
     {
       "ticker": "GNTX",
@@ -247,27 +247,13 @@
       "identifier": "371901109",
       "sector": "",
       "status": "changed",
-      "quantity_today": 8126786.0,
-      "quantity_prior": 8120792.0,
-      "quantity_pct_change": 0.0738,
-      "pct_of_fund_today": 0.53,
+      "quantity_today": 8129124.0,
+      "quantity_prior": 8126786.0,
+      "quantity_pct_change": 0.0288,
+      "pct_of_fund_today": 0.52,
       "pct_of_fund_prior": 0.53,
-      "pct_of_fund_change": 0.0,
-      "market_value_today": 155709219.76
-    },
-    {
-      "ticker": "HOG",
-      "name": "HARLEY DAVIDSON INC COMMON STOCK USD.01",
-      "identifier": "412822108",
-      "sector": "",
-      "status": "removed",
-      "quantity_today": null,
-      "quantity_prior": 4637057.0,
-      "quantity_pct_change": null,
-      "pct_of_fund_today": null,
-      "pct_of_fund_prior": 0.45,
-      "pct_of_fund_change": null,
-      "market_value_today": null
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 155510142.12
     },
     {
       "ticker": "INGR",
@@ -275,13 +261,13 @@
       "identifier": "457187102",
       "sector": "",
       "status": "changed",
-      "quantity_today": 2556533.0,
-      "quantity_prior": 2513361.0,
-      "quantity_pct_change": 1.7177,
-      "pct_of_fund_today": 0.73,
-      "pct_of_fund_prior": 0.7,
-      "pct_of_fund_change": 0.03,
-      "market_value_today": 216129299.82
+      "quantity_today": 2559396.0,
+      "quantity_prior": 2556533.0,
+      "quantity_pct_change": 0.112,
+      "pct_of_fund_today": 0.72,
+      "pct_of_fund_prior": 0.73,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 215526737.16
     },
     {
       "ticker": "INSW",
@@ -289,27 +275,27 @@
       "identifier": "Y41053102",
       "sector": "",
       "status": "changed",
-      "quantity_today": 1988559.0,
-      "quantity_prior": 1986525.0,
-      "quantity_pct_change": 0.1024,
-      "pct_of_fund_today": 0.61,
-      "pct_of_fund_prior": 0.63,
-      "pct_of_fund_change": -0.02,
-      "market_value_today": 179109509.13
+      "quantity_today": 1989357.0,
+      "quantity_prior": 1988559.0,
+      "quantity_pct_change": 0.0401,
+      "pct_of_fund_today": 0.63,
+      "pct_of_fund_prior": 0.61,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 186780728.73
     },
     {
       "ticker": "IRDM",
       "name": "IRIDIUM COMMUNICATIONS INC COMMON STOCK USD.001",
       "identifier": "46269C102",
       "sector": "",
-      "status": "changed",
+      "status": "unchanged",
       "quantity_today": 3472508.0,
-      "quantity_prior": 3484154.0,
-      "quantity_pct_change": -0.3343,
-      "pct_of_fund_today": 0.56,
-      "pct_of_fund_prior": 0.52,
-      "pct_of_fund_change": 0.04,
-      "market_value_today": 166992909.72
+      "quantity_prior": 3472508.0,
+      "quantity_pct_change": 0.0,
+      "pct_of_fund_today": 0.57,
+      "pct_of_fund_prior": 0.56,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 168277737.68
     },
     {
       "ticker": "LEA",
@@ -317,13 +303,13 @@
       "identifier": "521865204",
       "sector": "",
       "status": "changed",
-      "quantity_today": 2022199.0,
-      "quantity_prior": 2020273.0,
-      "quantity_pct_change": 0.0953,
-      "pct_of_fund_today": 0.64,
-      "pct_of_fund_prior": 0.67,
-      "pct_of_fund_change": -0.03,
-      "market_value_today": 187983619.04
+      "quantity_today": 2022948.0,
+      "quantity_prior": 2022199.0,
+      "quantity_pct_change": 0.037,
+      "pct_of_fund_today": 0.63,
+      "pct_of_fund_prior": 0.64,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 188033016.6
     },
     {
       "ticker": "LIVN",
@@ -334,10 +320,10 @@
       "quantity_today": 1601265.0,
       "quantity_prior": 1601265.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": 0.53,
-      "pct_of_fund_prior": 0.52,
-      "pct_of_fund_change": 0.01,
-      "market_value_today": 155466818.85
+      "pct_of_fund_today": 0.52,
+      "pct_of_fund_prior": 0.53,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 154922388.75
     },
     {
       "ticker": "LYFT",
@@ -345,13 +331,13 @@
       "identifier": "55087P104",
       "sector": "",
       "status": "changed",
-      "quantity_today": 19048650.0,
-      "quantity_prior": 19013028.0,
-      "quantity_pct_change": 0.1874,
-      "pct_of_fund_today": 0.91,
-      "pct_of_fund_prior": 0.93,
-      "pct_of_fund_change": -0.02,
-      "market_value_today": 268776451.5
+      "quantity_today": 19062923.0,
+      "quantity_prior": 19048650.0,
+      "quantity_pct_change": 0.0749,
+      "pct_of_fund_today": 0.93,
+      "pct_of_fund_prior": 0.91,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 276031125.04
     },
     {
       "ticker": "M",
@@ -359,13 +345,13 @@
       "identifier": "55616P104",
       "sector": "",
       "status": "changed",
-      "quantity_today": 10656972.0,
-      "quantity_prior": 10648260.0,
-      "quantity_pct_change": 0.0818,
-      "pct_of_fund_today": 0.63,
-      "pct_of_fund_prior": 0.64,
-      "pct_of_fund_change": -0.01,
-      "market_value_today": 186603579.72
+      "quantity_today": 10660472.0,
+      "quantity_prior": 10656972.0,
+      "quantity_pct_change": 0.0328,
+      "pct_of_fund_today": 0.64,
+      "pct_of_fund_prior": 0.63,
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 189223378.0
     },
     {
       "ticker": "MATX",
@@ -373,13 +359,13 @@
       "identifier": "57686G105",
       "sector": "",
       "status": "changed",
-      "quantity_today": 1564286.0,
-      "quantity_prior": 1562198.0,
-      "quantity_pct_change": 0.1337,
-      "pct_of_fund_today": 0.97,
-      "pct_of_fund_prior": 1.02,
-      "pct_of_fund_change": -0.05,
-      "market_value_today": 285716837.9
+      "quantity_today": 1565126.0,
+      "quantity_prior": 1564286.0,
+      "quantity_pct_change": 0.0537,
+      "pct_of_fund_today": 0.99,
+      "pct_of_fund_prior": 0.97,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 293805452.72
     },
     {
       "ticker": "MGY",
@@ -387,13 +373,13 @@
       "identifier": "559663109",
       "sector": "",
       "status": "changed",
-      "quantity_today": 7626178.0,
-      "quantity_prior": 7617610.0,
-      "quantity_pct_change": 0.1125,
-      "pct_of_fund_today": 0.53,
+      "quantity_today": 7629517.0,
+      "quantity_prior": 7626178.0,
+      "quantity_pct_change": 0.0438,
+      "pct_of_fund_today": 0.54,
       "pct_of_fund_prior": 0.53,
-      "pct_of_fund_change": 0.0,
-      "market_value_today": 157099266.8
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 160525037.68
     },
     {
       "ticker": "MTDR",
@@ -401,13 +387,13 @@
       "identifier": "576485205",
       "sector": "",
       "status": "changed",
-      "quantity_today": 3209803.0,
-      "quantity_prior": 3198139.0,
-      "quantity_pct_change": 0.3647,
-      "pct_of_fund_today": 0.46,
-      "pct_of_fund_prior": 0.45,
-      "pct_of_fund_change": 0.01,
-      "market_value_today": 134522843.73
+      "quantity_today": 3214311.0,
+      "quantity_prior": 3209803.0,
+      "quantity_pct_change": 0.1404,
+      "pct_of_fund_today": 0.45,
+      "pct_of_fund_prior": 0.46,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 135161777.55
     },
     {
       "ticker": "MTG",
@@ -415,13 +401,13 @@
       "identifier": "552848103",
       "sector": "",
       "status": "changed",
-      "quantity_today": 5993531.0,
-      "quantity_prior": 5987321.0,
-      "quantity_pct_change": 0.1037,
+      "quantity_today": 5995932.0,
+      "quantity_prior": 5993531.0,
+      "quantity_pct_change": 0.0401,
       "pct_of_fund_today": 0.51,
-      "pct_of_fund_prior": 0.5,
-      "pct_of_fund_change": 0.01,
-      "market_value_today": 150078016.24
+      "pct_of_fund_prior": 0.51,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 152296672.8
     },
     {
       "ticker": "MUR",
@@ -429,13 +415,13 @@
       "identifier": "626717102",
       "sector": "",
       "status": "changed",
-      "quantity_today": 5867784.0,
-      "quantity_prior": 5861070.0,
-      "quantity_pct_change": 0.1146,
+      "quantity_today": 5870367.0,
+      "quantity_prior": 5867784.0,
+      "quantity_pct_change": 0.044,
       "pct_of_fund_today": 0.53,
       "pct_of_fund_prior": 0.53,
       "pct_of_fund_change": 0.0,
-      "market_value_today": 157726033.92
+      "market_value_today": 158030279.64
     },
     {
       "ticker": "NE",
@@ -446,10 +432,10 @@
       "quantity_today": 3996325.0,
       "quantity_prior": 3996325.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": 0.52,
+      "pct_of_fund_today": 0.51,
       "pct_of_fund_prior": 0.52,
-      "pct_of_fund_change": 0.0,
-      "market_value_today": 154937520.25
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 151460717.5
     },
     {
       "ticker": "NOV",
@@ -457,13 +443,13 @@
       "identifier": "62955J103",
       "sector": "",
       "status": "changed",
-      "quantity_today": 9106980.0,
-      "quantity_prior": 9096324.0,
-      "quantity_pct_change": 0.1171,
-      "pct_of_fund_today": 0.5,
+      "quantity_today": 9111075.0,
+      "quantity_prior": 9106980.0,
+      "quantity_pct_change": 0.045,
+      "pct_of_fund_today": 0.51,
       "pct_of_fund_prior": 0.5,
-      "pct_of_fund_change": 0.0,
-      "market_value_today": 148990192.8
+      "pct_of_fund_change": 0.01,
+      "market_value_today": 152610506.25
     },
     {
       "ticker": "OZK",
@@ -471,13 +457,13 @@
       "identifier": "06417N103",
       "sector": "",
       "status": "changed",
-      "quantity_today": 3549709.0,
-      "quantity_prior": 3548107.0,
-      "quantity_pct_change": 0.0452,
+      "quantity_today": 3550325.0,
+      "quantity_prior": 3549709.0,
+      "quantity_pct_change": 0.0174,
       "pct_of_fund_today": 0.51,
       "pct_of_fund_prior": 0.51,
       "pct_of_fund_change": 0.0,
-      "market_value_today": 150862632.5
+      "market_value_today": 150800054.38
     },
     {
       "ticker": "PSMT",
@@ -485,13 +471,13 @@
       "identifier": "741511109",
       "sector": "",
       "status": "changed",
-      "quantity_today": 992343.0,
-      "quantity_prior": 981327.0,
-      "quantity_pct_change": 1.1226,
-      "pct_of_fund_today": 0.57,
-      "pct_of_fund_prior": 0.58,
-      "pct_of_fund_change": -0.01,
-      "market_value_today": 168767774.01
+      "quantity_today": 993323.0,
+      "quantity_prior": 992343.0,
+      "quantity_pct_change": 0.0988,
+      "pct_of_fund_today": 0.55,
+      "pct_of_fund_prior": 0.57,
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 163580431.64
     },
     {
       "ticker": "PTEN",
@@ -499,13 +485,13 @@
       "identifier": "703481101",
       "sector": "",
       "status": "changed",
-      "quantity_today": 15167575.0,
-      "quantity_prior": 15153445.0,
-      "quantity_pct_change": 0.0932,
-      "pct_of_fund_today": 0.46,
+      "quantity_today": 15173000.0,
+      "quantity_prior": 15167575.0,
+      "quantity_pct_change": 0.0358,
+      "pct_of_fund_today": 0.49,
       "pct_of_fund_prior": 0.46,
-      "pct_of_fund_change": 0.0,
-      "market_value_today": 136204823.5
+      "pct_of_fund_change": 0.03,
+      "market_value_today": 145357340.0
     },
     {
       "ticker": "PVH",
@@ -513,13 +499,13 @@
       "identifier": "693656100",
       "sector": "",
       "status": "changed",
-      "quantity_today": 1997487.0,
-      "quantity_prior": 1995885.0,
-      "quantity_pct_change": 0.0803,
+      "quantity_today": 1998131.0,
+      "quantity_prior": 1997487.0,
+      "quantity_pct_change": 0.0322,
       "pct_of_fund_today": 0.61,
       "pct_of_fund_prior": 0.61,
       "pct_of_fund_change": 0.0,
-      "market_value_today": 179494181.82
+      "market_value_today": 180531135.85
     },
     {
       "ticker": "RDN",
@@ -527,13 +513,13 @@
       "identifier": "750236101",
       "sector": "",
       "status": "changed",
-      "quantity_today": 4278656.0,
-      "quantity_prior": 4276262.0,
-      "quantity_pct_change": 0.056,
+      "quantity_today": 4279566.0,
+      "quantity_prior": 4278656.0,
+      "quantity_pct_change": 0.0213,
       "pct_of_fund_today": 0.52,
-      "pct_of_fund_prior": 0.5,
-      "pct_of_fund_change": 0.02,
-      "market_value_today": 152405726.72
+      "pct_of_fund_prior": 0.52,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 153465236.76
     },
     {
       "ticker": "RUSHA",
@@ -541,13 +527,13 @@
       "identifier": "781846209",
       "sector": "",
       "status": "changed",
-      "quantity_today": 5185286.0,
-      "quantity_prior": 5180732.0,
-      "quantity_pct_change": 0.0879,
+      "quantity_today": 5187092.0,
+      "quantity_prior": 5185286.0,
+      "quantity_pct_change": 0.0348,
       "pct_of_fund_today": 0.76,
       "pct_of_fund_prior": 0.76,
       "pct_of_fund_change": 0.0,
-      "market_value_today": 225145118.12
+      "market_value_today": 224471406.3
     },
     {
       "ticker": "SIG",
@@ -555,13 +541,13 @@
       "identifier": "G81276100",
       "sector": "",
       "status": "changed",
-      "quantity_today": 1795512.0,
-      "quantity_prior": 1794288.0,
-      "quantity_pct_change": 0.0682,
+      "quantity_today": 1796002.0,
+      "quantity_prior": 1795512.0,
+      "quantity_pct_change": 0.0273,
       "pct_of_fund_today": 0.61,
-      "pct_of_fund_prior": 0.6,
-      "pct_of_fund_change": 0.01,
-      "market_value_today": 179784616.56
+      "pct_of_fund_prior": 0.61,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 180749641.28
     },
     {
       "ticker": "SIGI",
@@ -569,13 +555,13 @@
       "identifier": "816300107",
       "sector": "",
       "status": "changed",
-      "quantity_today": 1883948.0,
-      "quantity_prior": 1882328.0,
-      "quantity_pct_change": 0.0861,
+      "quantity_today": 1884578.0,
+      "quantity_prior": 1883948.0,
+      "quantity_pct_change": 0.0334,
       "pct_of_fund_today": 0.63,
-      "pct_of_fund_prior": 0.62,
-      "pct_of_fund_change": 0.01,
-      "market_value_today": 185399322.68
+      "pct_of_fund_prior": 0.63,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 187345898.98
     },
     {
       "ticker": "SKYW",
@@ -583,13 +569,13 @@
       "identifier": "830879102",
       "sector": "",
       "status": "changed",
-      "quantity_today": 2579076.0,
-      "quantity_prior": 2577150.0,
-      "quantity_pct_change": 0.0747,
-      "pct_of_fund_today": 0.68,
+      "quantity_today": 2579825.0,
+      "quantity_prior": 2579076.0,
+      "quantity_pct_change": 0.029,
+      "pct_of_fund_today": 0.66,
       "pct_of_fund_prior": 0.68,
-      "pct_of_fund_change": 0.0,
-      "market_value_today": 200677903.56
+      "pct_of_fund_change": -0.02,
+      "market_value_today": 195937708.75
     },
     {
       "ticker": "SM",
@@ -600,10 +586,10 @@
       "quantity_today": 6891409.0,
       "quantity_prior": 6891409.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": 0.61,
-      "pct_of_fund_prior": 0.6,
-      "pct_of_fund_change": 0.01,
-      "market_value_today": 181106228.52
+      "pct_of_fund_today": 0.63,
+      "pct_of_fund_prior": 0.61,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 186688269.81
     },
     {
       "ticker": "TDS",
@@ -611,13 +597,13 @@
       "identifier": "879433829",
       "sector": "",
       "status": "changed",
-      "quantity_today": 5332021.0,
-      "quantity_prior": 5327647.0,
-      "quantity_pct_change": 0.0821,
+      "quantity_today": 5333729.0,
+      "quantity_prior": 5332021.0,
+      "quantity_pct_change": 0.032,
       "pct_of_fund_today": 0.58,
       "pct_of_fund_prior": 0.58,
       "pct_of_fund_change": 0.0,
-      "market_value_today": 170731312.42
+      "market_value_today": 173452867.08
     },
     {
       "ticker": "THG",
@@ -629,9 +615,9 @@
       "quantity_prior": 662285.0,
       "quantity_pct_change": 0.0,
       "pct_of_fund_today": 0.5,
-      "pct_of_fund_prior": 0.49,
-      "pct_of_fund_change": 0.01,
-      "market_value_today": 147345166.8
+      "pct_of_fund_prior": 0.5,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 147259069.75
     },
     {
       "ticker": "TPC",
@@ -639,13 +625,13 @@
       "identifier": "901109108",
       "sector": "",
       "status": "changed",
-      "quantity_today": 2626345.0,
-      "quantity_prior": 2622223.0,
-      "quantity_pct_change": 0.1572,
-      "pct_of_fund_today": 0.83,
-      "pct_of_fund_prior": 0.84,
-      "pct_of_fund_change": -0.01,
-      "market_value_today": 246613795.5
+      "quantity_today": 2627962.0,
+      "quantity_prior": 2626345.0,
+      "quantity_pct_change": 0.0616,
+      "pct_of_fund_today": 0.85,
+      "pct_of_fund_prior": 0.83,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 251653641.12
     },
     {
       "ticker": "TREX",
@@ -656,10 +642,10 @@
       "quantity_today": 3639395.0,
       "quantity_prior": 3639395.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": 0.61,
-      "pct_of_fund_prior": 0.63,
-      "pct_of_fund_change": -0.02,
-      "market_value_today": 179458567.45
+      "pct_of_fund_today": 0.6,
+      "pct_of_fund_prior": 0.61,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 176983778.85
     },
     {
       "ticker": "UNFI",
@@ -667,13 +653,13 @@
       "identifier": "911163103",
       "sector": "",
       "status": "changed",
-      "quantity_today": 4015929.0,
-      "quantity_prior": 4013013.0,
-      "quantity_pct_change": 0.0727,
-      "pct_of_fund_today": 0.73,
-      "pct_of_fund_prior": 0.72,
+      "quantity_today": 4017056.0,
+      "quantity_prior": 4015929.0,
+      "quantity_pct_change": 0.0281,
+      "pct_of_fund_today": 0.74,
+      "pct_of_fund_prior": 0.73,
       "pct_of_fund_change": 0.01,
-      "market_value_today": 217261758.9
+      "market_value_today": 221259444.48
     },
     {
       "ticker": "URBN",
@@ -681,13 +667,13 @@
       "identifier": "917047102",
       "sector": "",
       "status": "changed",
-      "quantity_today": 2055011.0,
-      "quantity_prior": 2052365.0,
-      "quantity_pct_change": 0.1289,
-      "pct_of_fund_today": 0.49,
-      "pct_of_fund_prior": 0.48,
+      "quantity_today": 2056026.0,
+      "quantity_prior": 2055011.0,
+      "quantity_pct_change": 0.0494,
+      "pct_of_fund_today": 0.5,
+      "pct_of_fund_prior": 0.49,
       "pct_of_fund_change": 0.01,
-      "market_value_today": 145803030.45
+      "market_value_today": 149719813.32
     },
     {
       "ticker": "VSAT",
@@ -698,10 +684,10 @@
       "quantity_today": 2493390.0,
       "quantity_prior": 2493390.0,
       "quantity_pct_change": 0.0,
-      "pct_of_fund_today": 0.54,
-      "pct_of_fund_prior": 0.52,
-      "pct_of_fund_change": 0.02,
-      "market_value_today": 159901100.7
+      "pct_of_fund_today": 0.53,
+      "pct_of_fund_prior": 0.54,
+      "pct_of_fund_change": -0.01,
+      "market_value_today": 158853876.9
     },
     {
       "ticker": "WFRD",
@@ -709,13 +695,13 @@
       "identifier": "94708K103",
       "sector": "",
       "status": "changed",
-      "quantity_today": 1878613.0,
-      "quantity_prior": 1876471.0,
-      "quantity_pct_change": 0.1142,
+      "quantity_today": 1879425.0,
+      "quantity_prior": 1878613.0,
+      "quantity_pct_change": 0.0432,
       "pct_of_fund_today": 0.48,
-      "pct_of_fund_prior": 0.46,
-      "pct_of_fund_change": 0.02,
-      "market_value_today": 141403200.51
+      "pct_of_fund_prior": 0.48,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 143099419.5
     }
   ]
 }
