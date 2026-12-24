@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "ticker": "AVUV",
   "holdings": [
     {
       "ticker": "GATX",
       "name": "GATX CORP COMMON STOCK USD.625",
       "identifier": "361448103",
-      "pct_of_fund": 1.08,
-      "quantity": 1876966.0,
-      "market_value": 333574397.52,
+      "pct_of_fund": 1.09,
+      "quantity": 1880486.0,
+      "market_value": 336644603.72,
       "sector": ""
     },
     {
       "ticker": "MATX",
       "name": "MATSON INC COMMON STOCK",
       "identifier": "57686G105",
-      "pct_of_fund": 1.0,
-      "quantity": 1573128.0,
-      "market_value": 309339889.92,
+      "pct_of_fund": 1.01,
+      "quantity": 1575812.0,
+      "market_value": 311727129.84,
       "sector": ""
     },
     {
@@ -25,26 +25,35 @@
       "name": "LYFT INC A COMMON STOCK USD.00001",
       "identifier": "55087P104",
       "pct_of_fund": 0.99,
-      "quantity": 19538934.0,
-      "market_value": 304025813.04,
+      "quantity": 19582120.0,
+      "market_value": 305481072.0,
       "sector": ""
     },
     {
       "ticker": "ANF",
       "name": "ABERCROMBIE + FITCH CO CL A COMMON STOCK USD.01",
       "identifier": "002896207",
-      "pct_of_fund": 0.88,
+      "pct_of_fund": 0.91,
       "quantity": 1500977.0,
-      "market_value": 272232198.49,
+      "market_value": 282829096.11,
       "sector": ""
     },
     {
       "ticker": "TPC",
       "name": "TUTOR PERINI CORP COMMON STOCK USD1.0",
       "identifier": "901109108",
-      "pct_of_fund": 0.87,
-      "quantity": 2659697.0,
-      "market_value": 268203845.48,
+      "pct_of_fund": 0.88,
+      "quantity": 2664867.0,
+      "market_value": 271869731.34,
+      "sector": ""
+    },
+    {
+      "ticker": "RUSHA",
+      "name": "RUSH ENTERPRISES INC CL A COMMON STOCK USD.01",
+      "identifier": "781846209",
+      "pct_of_fund": 0.74,
+      "quantity": 5210501.0,
+      "market_value": 228532573.86,
       "sector": ""
     },
     {
@@ -52,17 +61,8 @@
       "name": "INGREDION INC COMMON STOCK USD.01",
       "identifier": "457187102",
       "pct_of_fund": 0.73,
-      "quantity": 2615192.0,
-      "market_value": 223677371.76,
-      "sector": ""
-    },
-    {
-      "ticker": "RUSHA",
-      "name": "RUSH ENTERPRISES INC CL A COMMON STOCK USD.01",
-      "identifier": "781846209",
-      "pct_of_fund": 0.72,
-      "quantity": 5204561.0,
-      "market_value": 222390891.53,
+      "quantity": 2624784.0,
+      "market_value": 226256380.8,
       "sector": ""
     },
     {
@@ -70,8 +70,8 @@
       "name": "UNITED NATURAL FOODS INC COMMON STOCK USD.01",
       "identifier": "911163103",
       "pct_of_fund": 0.71,
-      "quantity": 4029710.0,
-      "market_value": 219780383.4,
+      "quantity": 4034088.0,
+      "market_value": 221148704.16,
       "sector": ""
     },
     {
@@ -79,53 +79,62 @@
       "name": "INTERNATIONAL SEAWAYS INC COMMON STOCK",
       "identifier": "Y41053102",
       "pct_of_fund": 0.7,
-      "quantity": 1996165.0,
-      "market_value": 214028811.3,
-      "sector": ""
-    },
-    {
-      "ticker": "CROX",
-      "name": "CROCS INC COMMON STOCK USD.001",
-      "identifier": "227046109",
-      "pct_of_fund": 0.68,
-      "quantity": 1471310.0,
-      "market_value": 209705814.3,
-      "sector": ""
-    },
-    {
-      "ticker": "SM",
-      "name": "SM ENERGY CO COMMON STOCK USD.01",
-      "identifier": "78454L100",
-      "pct_of_fund": 0.67,
-      "quantity": 6865787.0,
-      "market_value": 204737768.34,
+      "quantity": 1998299.0,
+      "market_value": 217474880.17,
       "sector": ""
     },
     {
       "ticker": "SKYW",
       "name": "SKYWEST INC COMMON STOCK",
       "identifier": "830879102",
-      "pct_of_fund": 0.66,
-      "quantity": 2587659.0,
-      "market_value": 203519380.35,
+      "pct_of_fund": 0.68,
+      "quantity": 2590299.0,
+      "market_value": 210125054.88,
+      "sector": ""
+    },
+    {
+      "ticker": "CROX",
+      "name": "CROCS INC COMMON STOCK USD.001",
+      "identifier": "227046109",
+      "pct_of_fund": 0.67,
+      "quantity": 1473994.0,
+      "market_value": 209108158.81,
       "sector": ""
     },
     {
       "ticker": "LEA",
       "name": "LEAR CORP COMMON STOCK USD.01",
       "identifier": "521865204",
+      "pct_of_fund": 0.67,
+      "quantity": 2031231.0,
+      "market_value": 206413694.22,
+      "sector": ""
+    },
+    {
+      "ticker": "SM",
+      "name": "SM ENERGY CO COMMON STOCK USD.01",
+      "identifier": "78454L100",
       "pct_of_fund": 0.66,
-      "quantity": 2029229.0,
-      "market_value": 201786531.76,
+      "quantity": 6865787.0,
+      "market_value": 203845216.03,
       "sector": ""
     },
     {
       "ticker": "CBT",
       "name": "CABOT CORP COMMON STOCK USD1.0",
       "identifier": "127055101",
-      "pct_of_fund": 0.64,
-      "quantity": 3112076.0,
-      "market_value": 198114758.16,
+      "pct_of_fund": 0.63,
+      "quantity": 3116168.0,
+      "market_value": 196225098.96,
+      "sector": ""
+    },
+    {
+      "ticker": "M",
+      "name": "MACY S INC COMMON STOCK USD.01",
+      "identifier": "55616P104",
+      "pct_of_fund": 0.63,
+      "quantity": 10696642.0,
+      "market_value": 195106750.08,
       "sector": ""
     },
     {
@@ -133,35 +142,8 @@
       "name": "SELECTIVE INSURANCE GROUP COMMON STOCK USD2.0",
       "identifier": "816300107",
       "pct_of_fund": 0.62,
-      "quantity": 1890509.0,
-      "market_value": 191338415.89,
-      "sector": ""
-    },
-    {
-      "ticker": "M",
-      "name": "MACY S INC COMMON STOCK USD.01",
-      "identifier": "55616P104",
-      "pct_of_fund": 0.62,
-      "quantity": 10687644.0,
-      "market_value": 191201951.16,
-      "sector": ""
-    },
-    {
-      "ticker": "TDS",
-      "name": "TELEPHONE AND DATA SYSTEMS COMMON STOCK USD.01",
-      "identifier": "879433829",
-      "pct_of_fund": 0.61,
-      "quantity": 5350662.0,
-      "market_value": 186684597.18,
-      "sector": ""
-    },
-    {
-      "ticker": "TREX",
-      "name": "TREX COMPANY INC COMMON STOCK USD.01",
-      "identifier": "89531P105",
-      "pct_of_fund": 0.6,
-      "quantity": 3610564.0,
-      "market_value": 186124574.2,
+      "quantity": 1892489.0,
+      "market_value": 192712154.87,
       "sector": ""
     },
     {
@@ -169,8 +151,26 @@
       "name": "CNX RESOURCES CORP COMMON STOCK USD.01",
       "identifier": "12653C108",
       "pct_of_fund": 0.6,
-      "quantity": 5415723.0,
-      "market_value": 185813456.13,
+      "quantity": 5424611.0,
+      "market_value": 186443880.07,
+      "sector": ""
+    },
+    {
+      "ticker": "TDS",
+      "name": "TELEPHONE AND DATA SYSTEMS COMMON STOCK USD.01",
+      "identifier": "879433829",
+      "pct_of_fund": 0.6,
+      "quantity": 5356382.0,
+      "market_value": 186402093.6,
+      "sector": ""
+    },
+    {
+      "ticker": "TREX",
+      "name": "TREX COMPANY INC COMMON STOCK USD.01",
+      "identifier": "89531P105",
+      "pct_of_fund": 0.59,
+      "quantity": 3610564.0,
+      "market_value": 184391503.48,
       "sector": ""
     },
     {
@@ -178,8 +178,8 @@
       "name": "EAGLE MATERIALS INC COMMON STOCK USD.01",
       "identifier": "26969P108",
       "pct_of_fund": 0.59,
-      "quantity": 1081642.0,
-      "market_value": 180926257.34,
+      "quantity": 1083996.0,
+      "market_value": 184257640.08,
       "sector": ""
     },
     {
@@ -187,53 +187,35 @@
       "name": "ESSENT GROUP LTD COMMON STOCK USD.015",
       "identifier": "G3198U102",
       "pct_of_fund": 0.58,
-      "quantity": 2788706.0,
-      "market_value": 179258021.68,
-      "sector": ""
-    },
-    {
-      "ticker": "SIG",
-      "name": "SIGNET JEWELERS LTD COMMON STOCK USD.18",
-      "identifier": "G81276100",
-      "pct_of_fund": 0.58,
-      "quantity": 1799438.0,
-      "market_value": 177460575.56,
+      "quantity": 2790400.0,
+      "market_value": 180287744.0,
       "sector": ""
     },
     {
       "ticker": "PVH",
       "name": "PVH CORP COMMON STOCK USD1.0",
       "identifier": "693656100",
-      "pct_of_fund": 0.57,
-      "quantity": 2003777.0,
-      "market_value": 176552791.47,
+      "pct_of_fund": 0.58,
+      "quantity": 2005669.0,
+      "market_value": 178524597.69,
       "sector": ""
     },
     {
-      "ticker": "DXC",
-      "name": "DXC TECHNOLOGY CO COMMON STOCK USD.01",
-      "identifier": "23355L106",
+      "ticker": "SIG",
+      "name": "SIGNET JEWELERS LTD COMMON STOCK USD.18",
+      "identifier": "G81276100",
       "pct_of_fund": 0.57,
-      "quantity": 11777830.0,
-      "market_value": 175371888.7,
+      "quantity": 1800538.0,
+      "market_value": 176002589.5,
       "sector": ""
     },
     {
       "ticker": "MGY",
       "name": "MAGNOLIA OIL + GAS CORP   A COMMON STOCK USD.0001",
       "identifier": "559663109",
-      "pct_of_fund": 0.57,
-      "quantity": 7825866.0,
-      "market_value": 174438553.14,
-      "sector": ""
-    },
-    {
-      "ticker": "AROC",
-      "name": "ARCHROCK INC COMMON STOCK USD.01",
-      "identifier": "03957W106",
-      "pct_of_fund": 0.55,
-      "quantity": 6019984.0,
-      "market_value": 170124747.84,
+      "pct_of_fund": 0.56,
+      "quantity": 7847470.0,
+      "market_value": 174998581.0,
       "sector": ""
     },
     {
@@ -241,17 +223,17 @@
       "name": "MURPHY OIL CORP COMMON STOCK USD1.0",
       "identifier": "626717102",
       "pct_of_fund": 0.55,
-      "quantity": 5893757.0,
-      "market_value": 170093827.02,
+      "quantity": 5901325.0,
+      "market_value": 171256451.5,
       "sector": ""
     },
     {
-      "ticker": "NE",
-      "name": "NOBLE CORP PLC COMMON STOCK USD.00001",
-      "identifier": "G65431127",
+      "ticker": "AROC",
+      "name": "ARCHROCK INC COMMON STOCK USD.01",
+      "identifier": "03957W106",
       "pct_of_fund": 0.55,
-      "quantity": 3994530.0,
-      "market_value": 167810205.3,
+      "quantity": 6028366.0,
+      "market_value": 170120488.52,
       "sector": ""
     },
     {
@@ -259,8 +241,17 @@
       "name": "CNO FINANCIAL GROUP INC COMMON STOCK USD.01",
       "identifier": "12621E103",
       "pct_of_fund": 0.54,
-      "quantity": 3268567.0,
-      "market_value": 166304688.96,
+      "quantity": 3270899.0,
+      "market_value": 168712970.42,
+      "sector": ""
+    },
+    {
+      "ticker": "PTEN",
+      "name": "PATTERSON UTI ENERGY INC COMMON STOCK USD.01",
+      "identifier": "703481101",
+      "pct_of_fund": 0.54,
+      "quantity": 15236818.0,
+      "market_value": 168062102.54,
       "sector": ""
     },
     {
@@ -268,8 +259,26 @@
       "name": "PRICESMART INC COMMON STOCK USD.0001",
       "identifier": "741511109",
       "pct_of_fund": 0.54,
-      "quantity": 1003279.0,
-      "market_value": 165811920.33,
+      "quantity": 1006667.0,
+      "market_value": 166965788.62,
+      "sector": ""
+    },
+    {
+      "ticker": "DXC",
+      "name": "DXC TECHNOLOGY CO COMMON STOCK USD.01",
+      "identifier": "23355L106",
+      "pct_of_fund": 0.54,
+      "quantity": 11797036.0,
+      "market_value": 166456177.96,
+      "sector": ""
+    },
+    {
+      "ticker": "NE",
+      "name": "NOBLE CORP PLC COMMON STOCK USD.00001",
+      "identifier": "G65431127",
+      "pct_of_fund": 0.54,
+      "quantity": 4000602.0,
+      "market_value": 165944970.96,
       "sector": ""
     },
     {
@@ -277,17 +286,8 @@
       "name": "NOV INC COMMON STOCK USD.01",
       "identifier": "62955J103",
       "pct_of_fund": 0.53,
-      "quantity": 9184287.0,
-      "market_value": 163572151.47,
-      "sector": ""
-    },
-    {
-      "ticker": "PTEN",
-      "name": "PATTERSON UTI ENERGY INC COMMON STOCK USD.01",
-      "identifier": "703481101",
-      "pct_of_fund": 0.53,
-      "quantity": 15221220.0,
-      "market_value": 161953780.8,
+      "quantity": 9210181.0,
+      "market_value": 164033323.61,
       "sector": ""
     },
     {
@@ -295,44 +295,26 @@
       "name": "GENTEX CORP COMMON STOCK USD.06",
       "identifier": "371901109",
       "pct_of_fund": 0.52,
-      "quantity": 8149250.0,
-      "market_value": 160458732.5,
-      "sector": ""
-    },
-    {
-      "ticker": "RDN",
-      "name": "RADIAN GROUP INC COMMON STOCK USD.001",
-      "identifier": "750236101",
-      "pct_of_fund": 0.52,
-      "quantity": 4288006.0,
-      "market_value": 158784862.18,
-      "sector": ""
-    },
-    {
-      "ticker": "VSAT",
-      "name": "VIASAT INC COMMON STOCK USD.0001",
-      "identifier": "92552V100",
-      "pct_of_fund": 0.51,
-      "quantity": 2460842.0,
-      "market_value": 158330574.28,
-      "sector": ""
-    },
-    {
-      "ticker": "MTG",
-      "name": "MGIC INVESTMENT CORP COMMON STOCK USD1.0",
-      "identifier": "552848103",
-      "pct_of_fund": 0.51,
-      "quantity": 6018064.0,
-      "market_value": 158214902.56,
+      "quantity": 8155806.0,
+      "market_value": 161974307.16,
       "sector": ""
     },
     {
       "ticker": "ARCB",
       "name": "ARCBEST CORP COMMON STOCK USD.01",
       "identifier": "03937C105",
+      "pct_of_fund": 0.52,
+      "quantity": 1280238.0,
+      "market_value": 161630047.5,
+      "sector": ""
+    },
+    {
+      "ticker": "RDN",
+      "name": "RADIAN GROUP INC COMMON STOCK USD.001",
+      "identifier": "750236101",
       "pct_of_fund": 0.51,
-      "quantity": 1278654.0,
-      "market_value": 158041634.4,
+      "quantity": 4290778.0,
+      "market_value": 158973324.9,
       "sector": ""
     },
     {
@@ -341,16 +323,25 @@
       "identifier": "94708K103",
       "pct_of_fund": 0.51,
       "quantity": 1880460.0,
-      "market_value": 157074823.8,
+      "market_value": 158052663.0,
       "sector": ""
     },
     {
-      "ticker": "CAKE",
-      "name": "CHEESECAKE FACTORY INC/THE COMMON STOCK USD.01",
-      "identifier": "163072101",
+      "ticker": "MTG",
+      "name": "MGIC INVESTMENT CORP COMMON STOCK USD1.0",
+      "identifier": "552848103",
       "pct_of_fund": 0.51,
-      "quantity": 1651366.0,
-      "market_value": 155575190.86,
+      "quantity": 6025280.0,
+      "market_value": 157982841.6,
+      "sector": ""
+    },
+    {
+      "ticker": "VSAT",
+      "name": "VIASAT INC COMMON STOCK USD.0001",
+      "identifier": "92552V100",
+      "pct_of_fund": 0.51,
+      "quantity": 2460842.0,
+      "market_value": 157297020.64,
       "sector": ""
     },
     {
@@ -358,8 +349,17 @@
       "name": "BANK OZK COMMON STOCK",
       "identifier": "06417N103",
       "pct_of_fund": 0.5,
-      "quantity": 3555721.0,
-      "market_value": 154904985.37,
+      "quantity": 3557481.0,
+      "market_value": 155888817.42,
+      "sector": ""
+    },
+    {
+      "ticker": "CAKE",
+      "name": "CHEESECAKE FACTORY INC/THE COMMON STOCK USD.01",
+      "identifier": "163072101",
+      "pct_of_fund": 0.5,
+      "quantity": 1654028.0,
+      "market_value": 154386973.52,
       "sector": ""
     },
     {
@@ -368,16 +368,7 @@
       "identifier": "G5509L101",
       "pct_of_fund": 0.5,
       "quantity": 1596592.0,
-      "market_value": 153687945.92,
-      "sector": ""
-    },
-    {
-      "ticker": "CHRD",
-      "name": "CHORD ENERGY CORP COMMON STOCK",
-      "identifier": "674215207",
-      "pct_of_fund": 0.49,
-      "quantity": 1219335.0,
-      "market_value": 152294941.5,
+      "market_value": 154294650.88,
       "sector": ""
     },
     {
@@ -385,8 +376,26 @@
       "name": "BRUNSWICK CORP COMMON STOCK USD.75",
       "identifier": "117043109",
       "pct_of_fund": 0.49,
-      "quantity": 2163878.0,
-      "market_value": 150779019.04,
+      "quantity": 2166914.0,
+      "market_value": 153352503.78,
+      "sector": ""
+    },
+    {
+      "ticker": "CHRD",
+      "name": "CHORD ENERGY CORP COMMON STOCK",
+      "identifier": "674215207",
+      "pct_of_fund": 0.49,
+      "quantity": 1226485.0,
+      "market_value": 152574734.0,
+      "sector": ""
+    },
+    {
+      "ticker": "MTDR",
+      "name": "MATADOR RESOURCES CO COMMON STOCK USD.01",
+      "identifier": "576485205",
+      "pct_of_fund": 0.48,
+      "quantity": 3328018.0,
+      "market_value": 148995365.86,
       "sector": ""
     },
     {
@@ -395,16 +404,7 @@
       "identifier": "410867105",
       "pct_of_fund": 0.48,
       "quantity": 659104.0,
-      "market_value": 148838865.28,
-      "sector": ""
-    },
-    {
-      "ticker": "MTDR",
-      "name": "MATADOR RESOURCES CO COMMON STOCK USD.01",
-      "identifier": "576485205",
-      "pct_of_fund": 0.48,
-      "quantity": 3315082.0,
-      "market_value": 148349919.5,
+      "market_value": 148588405.76,
       "sector": ""
     },
     {
@@ -412,8 +412,8 @@
       "name": "AXOS FINANCIAL INC COMMON STOCK USD.01",
       "identifier": "05465C100",
       "pct_of_fund": 0.47,
-      "quantity": 1817811.0,
-      "market_value": 143843384.43,
+      "quantity": 1819483.0,
+      "market_value": 146341017.69,
       "sector": ""
     },
     {
@@ -421,8 +421,8 @@
       "name": "ACADEMY SPORTS + OUTDOORS IN COMMON STOCK USD.01",
       "identifier": "00402L107",
       "pct_of_fund": 0.47,
-      "quantity": 2522040.0,
-      "market_value": 143655398.4,
+      "quantity": 2525846.0,
+      "market_value": 145008818.86,
       "sector": ""
     },
     {
@@ -430,44 +430,44 @@
       "name": "PAR PACIFIC HOLDINGS INC COMMON STOCK USD.01",
       "identifier": "69888T207",
       "pct_of_fund": 0.46,
-      "quantity": 2197309.0,
-      "market_value": 142429569.38,
+      "quantity": 2200719.0,
+      "market_value": 141550246.08,
       "sector": ""
     },
     {
       "ticker": "KMX",
       "name": "CARMAX INC COMMON STOCK USD.5",
       "identifier": "143130102",
-      "pct_of_fund": 0.45,
+      "pct_of_fund": 0.46,
       "quantity": 2367337.0,
-      "market_value": 139814923.22,
+      "market_value": 141519405.86,
       "sector": ""
     },
     {
       "ticker": "URBN",
       "name": "URBAN OUTFITTERS INC COMMON STOCK USD.0001",
       "identifier": "917047102",
-      "pct_of_fund": 0.45,
-      "quantity": 2065041.0,
-      "market_value": 139121812.17,
+      "pct_of_fund": 0.46,
+      "quantity": 2068121.0,
+      "market_value": 141480157.61,
       "sector": ""
     },
     {
       "ticker": "GATX",
       "name": "GATX CORP COMMON STOCK USD.625",
       "identifier": "361448103",
-      "pct_of_fund": 1.08,
-      "quantity": 1876966.0,
-      "market_value": 333574397.52,
+      "pct_of_fund": 1.09,
+      "quantity": 1880486.0,
+      "market_value": 336644603.72,
       "sector": ""
     },
     {
       "ticker": "MATX",
       "name": "MATSON INC COMMON STOCK",
       "identifier": "57686G105",
-      "pct_of_fund": 1.0,
-      "quantity": 1573128.0,
-      "market_value": 309339889.92,
+      "pct_of_fund": 1.01,
+      "quantity": 1575812.0,
+      "market_value": 311727129.84,
       "sector": ""
     },
     {
@@ -475,26 +475,35 @@
       "name": "LYFT INC A COMMON STOCK USD.00001",
       "identifier": "55087P104",
       "pct_of_fund": 0.99,
-      "quantity": 19538934.0,
-      "market_value": 304025813.04,
+      "quantity": 19582120.0,
+      "market_value": 305481072.0,
       "sector": ""
     },
     {
       "ticker": "ANF",
       "name": "ABERCROMBIE + FITCH CO CL A COMMON STOCK USD.01",
       "identifier": "002896207",
-      "pct_of_fund": 0.88,
+      "pct_of_fund": 0.91,
       "quantity": 1500977.0,
-      "market_value": 272232198.49,
+      "market_value": 282829096.11,
       "sector": ""
     },
     {
       "ticker": "TPC",
       "name": "TUTOR PERINI CORP COMMON STOCK USD1.0",
       "identifier": "901109108",
-      "pct_of_fund": 0.87,
-      "quantity": 2659697.0,
-      "market_value": 268203845.48,
+      "pct_of_fund": 0.88,
+      "quantity": 2664867.0,
+      "market_value": 271869731.34,
+      "sector": ""
+    },
+    {
+      "ticker": "RUSHA",
+      "name": "RUSH ENTERPRISES INC CL A COMMON STOCK USD.01",
+      "identifier": "781846209",
+      "pct_of_fund": 0.74,
+      "quantity": 5210501.0,
+      "market_value": 228532573.86,
       "sector": ""
     },
     {
@@ -502,17 +511,8 @@
       "name": "INGREDION INC COMMON STOCK USD.01",
       "identifier": "457187102",
       "pct_of_fund": 0.73,
-      "quantity": 2615192.0,
-      "market_value": 223677371.76,
-      "sector": ""
-    },
-    {
-      "ticker": "RUSHA",
-      "name": "RUSH ENTERPRISES INC CL A COMMON STOCK USD.01",
-      "identifier": "781846209",
-      "pct_of_fund": 0.72,
-      "quantity": 5204561.0,
-      "market_value": 222390891.53,
+      "quantity": 2624784.0,
+      "market_value": 226256380.8,
       "sector": ""
     },
     {
@@ -520,8 +520,8 @@
       "name": "UNITED NATURAL FOODS INC COMMON STOCK USD.01",
       "identifier": "911163103",
       "pct_of_fund": 0.71,
-      "quantity": 4029710.0,
-      "market_value": 219780383.4,
+      "quantity": 4034088.0,
+      "market_value": 221148704.16,
       "sector": ""
     },
     {
@@ -529,53 +529,62 @@
       "name": "INTERNATIONAL SEAWAYS INC COMMON STOCK",
       "identifier": "Y41053102",
       "pct_of_fund": 0.7,
-      "quantity": 1996165.0,
-      "market_value": 214028811.3,
-      "sector": ""
-    },
-    {
-      "ticker": "CROX",
-      "name": "CROCS INC COMMON STOCK USD.001",
-      "identifier": "227046109",
-      "pct_of_fund": 0.68,
-      "quantity": 1471310.0,
-      "market_value": 209705814.3,
-      "sector": ""
-    },
-    {
-      "ticker": "SM",
-      "name": "SM ENERGY CO COMMON STOCK USD.01",
-      "identifier": "78454L100",
-      "pct_of_fund": 0.67,
-      "quantity": 6865787.0,
-      "market_value": 204737768.34,
+      "quantity": 1998299.0,
+      "market_value": 217474880.17,
       "sector": ""
     },
     {
       "ticker": "SKYW",
       "name": "SKYWEST INC COMMON STOCK",
       "identifier": "830879102",
-      "pct_of_fund": 0.66,
-      "quantity": 2587659.0,
-      "market_value": 203519380.35,
+      "pct_of_fund": 0.68,
+      "quantity": 2590299.0,
+      "market_value": 210125054.88,
+      "sector": ""
+    },
+    {
+      "ticker": "CROX",
+      "name": "CROCS INC COMMON STOCK USD.001",
+      "identifier": "227046109",
+      "pct_of_fund": 0.67,
+      "quantity": 1473994.0,
+      "market_value": 209108158.81,
       "sector": ""
     },
     {
       "ticker": "LEA",
       "name": "LEAR CORP COMMON STOCK USD.01",
       "identifier": "521865204",
+      "pct_of_fund": 0.67,
+      "quantity": 2031231.0,
+      "market_value": 206413694.22,
+      "sector": ""
+    },
+    {
+      "ticker": "SM",
+      "name": "SM ENERGY CO COMMON STOCK USD.01",
+      "identifier": "78454L100",
       "pct_of_fund": 0.66,
-      "quantity": 2029229.0,
-      "market_value": 201786531.76,
+      "quantity": 6865787.0,
+      "market_value": 203845216.03,
       "sector": ""
     },
     {
       "ticker": "CBT",
       "name": "CABOT CORP COMMON STOCK USD1.0",
       "identifier": "127055101",
-      "pct_of_fund": 0.64,
-      "quantity": 3112076.0,
-      "market_value": 198114758.16,
+      "pct_of_fund": 0.63,
+      "quantity": 3116168.0,
+      "market_value": 196225098.96,
+      "sector": ""
+    },
+    {
+      "ticker": "M",
+      "name": "MACY S INC COMMON STOCK USD.01",
+      "identifier": "55616P104",
+      "pct_of_fund": 0.63,
+      "quantity": 10696642.0,
+      "market_value": 195106750.08,
       "sector": ""
     },
     {
@@ -583,35 +592,8 @@
       "name": "SELECTIVE INSURANCE GROUP COMMON STOCK USD2.0",
       "identifier": "816300107",
       "pct_of_fund": 0.62,
-      "quantity": 1890509.0,
-      "market_value": 191338415.89,
-      "sector": ""
-    },
-    {
-      "ticker": "M",
-      "name": "MACY S INC COMMON STOCK USD.01",
-      "identifier": "55616P104",
-      "pct_of_fund": 0.62,
-      "quantity": 10687644.0,
-      "market_value": 191201951.16,
-      "sector": ""
-    },
-    {
-      "ticker": "TDS",
-      "name": "TELEPHONE AND DATA SYSTEMS COMMON STOCK USD.01",
-      "identifier": "879433829",
-      "pct_of_fund": 0.61,
-      "quantity": 5350662.0,
-      "market_value": 186684597.18,
-      "sector": ""
-    },
-    {
-      "ticker": "TREX",
-      "name": "TREX COMPANY INC COMMON STOCK USD.01",
-      "identifier": "89531P105",
-      "pct_of_fund": 0.6,
-      "quantity": 3610564.0,
-      "market_value": 186124574.2,
+      "quantity": 1892489.0,
+      "market_value": 192712154.87,
       "sector": ""
     },
     {
@@ -619,8 +601,26 @@
       "name": "CNX RESOURCES CORP COMMON STOCK USD.01",
       "identifier": "12653C108",
       "pct_of_fund": 0.6,
-      "quantity": 5415723.0,
-      "market_value": 185813456.13,
+      "quantity": 5424611.0,
+      "market_value": 186443880.07,
+      "sector": ""
+    },
+    {
+      "ticker": "TDS",
+      "name": "TELEPHONE AND DATA SYSTEMS COMMON STOCK USD.01",
+      "identifier": "879433829",
+      "pct_of_fund": 0.6,
+      "quantity": 5356382.0,
+      "market_value": 186402093.6,
+      "sector": ""
+    },
+    {
+      "ticker": "TREX",
+      "name": "TREX COMPANY INC COMMON STOCK USD.01",
+      "identifier": "89531P105",
+      "pct_of_fund": 0.59,
+      "quantity": 3610564.0,
+      "market_value": 184391503.48,
       "sector": ""
     },
     {
@@ -628,8 +628,8 @@
       "name": "EAGLE MATERIALS INC COMMON STOCK USD.01",
       "identifier": "26969P108",
       "pct_of_fund": 0.59,
-      "quantity": 1081642.0,
-      "market_value": 180926257.34,
+      "quantity": 1083996.0,
+      "market_value": 184257640.08,
       "sector": ""
     },
     {
@@ -637,53 +637,35 @@
       "name": "ESSENT GROUP LTD COMMON STOCK USD.015",
       "identifier": "G3198U102",
       "pct_of_fund": 0.58,
-      "quantity": 2788706.0,
-      "market_value": 179258021.68,
-      "sector": ""
-    },
-    {
-      "ticker": "SIG",
-      "name": "SIGNET JEWELERS LTD COMMON STOCK USD.18",
-      "identifier": "G81276100",
-      "pct_of_fund": 0.58,
-      "quantity": 1799438.0,
-      "market_value": 177460575.56,
+      "quantity": 2790400.0,
+      "market_value": 180287744.0,
       "sector": ""
     },
     {
       "ticker": "PVH",
       "name": "PVH CORP COMMON STOCK USD1.0",
       "identifier": "693656100",
-      "pct_of_fund": 0.57,
-      "quantity": 2003777.0,
-      "market_value": 176552791.47,
+      "pct_of_fund": 0.58,
+      "quantity": 2005669.0,
+      "market_value": 178524597.69,
       "sector": ""
     },
     {
-      "ticker": "DXC",
-      "name": "DXC TECHNOLOGY CO COMMON STOCK USD.01",
-      "identifier": "23355L106",
+      "ticker": "SIG",
+      "name": "SIGNET JEWELERS LTD COMMON STOCK USD.18",
+      "identifier": "G81276100",
       "pct_of_fund": 0.57,
-      "quantity": 11777830.0,
-      "market_value": 175371888.7,
+      "quantity": 1800538.0,
+      "market_value": 176002589.5,
       "sector": ""
     },
     {
       "ticker": "MGY",
       "name": "MAGNOLIA OIL + GAS CORP   A COMMON STOCK USD.0001",
       "identifier": "559663109",
-      "pct_of_fund": 0.57,
-      "quantity": 7825866.0,
-      "market_value": 174438553.14,
-      "sector": ""
-    },
-    {
-      "ticker": "AROC",
-      "name": "ARCHROCK INC COMMON STOCK USD.01",
-      "identifier": "03957W106",
-      "pct_of_fund": 0.55,
-      "quantity": 6019984.0,
-      "market_value": 170124747.84,
+      "pct_of_fund": 0.56,
+      "quantity": 7847470.0,
+      "market_value": 174998581.0,
       "sector": ""
     },
     {
@@ -691,17 +673,17 @@
       "name": "MURPHY OIL CORP COMMON STOCK USD1.0",
       "identifier": "626717102",
       "pct_of_fund": 0.55,
-      "quantity": 5893757.0,
-      "market_value": 170093827.02,
+      "quantity": 5901325.0,
+      "market_value": 171256451.5,
       "sector": ""
     },
     {
-      "ticker": "NE",
-      "name": "NOBLE CORP PLC COMMON STOCK USD.00001",
-      "identifier": "G65431127",
+      "ticker": "AROC",
+      "name": "ARCHROCK INC COMMON STOCK USD.01",
+      "identifier": "03957W106",
       "pct_of_fund": 0.55,
-      "quantity": 3994530.0,
-      "market_value": 167810205.3,
+      "quantity": 6028366.0,
+      "market_value": 170120488.52,
       "sector": ""
     },
     {
@@ -709,8 +691,17 @@
       "name": "CNO FINANCIAL GROUP INC COMMON STOCK USD.01",
       "identifier": "12621E103",
       "pct_of_fund": 0.54,
-      "quantity": 3268567.0,
-      "market_value": 166304688.96,
+      "quantity": 3270899.0,
+      "market_value": 168712970.42,
+      "sector": ""
+    },
+    {
+      "ticker": "PTEN",
+      "name": "PATTERSON UTI ENERGY INC COMMON STOCK USD.01",
+      "identifier": "703481101",
+      "pct_of_fund": 0.54,
+      "quantity": 15236818.0,
+      "market_value": 168062102.54,
       "sector": ""
     },
     {
@@ -718,8 +709,26 @@
       "name": "PRICESMART INC COMMON STOCK USD.0001",
       "identifier": "741511109",
       "pct_of_fund": 0.54,
-      "quantity": 1003279.0,
-      "market_value": 165811920.33,
+      "quantity": 1006667.0,
+      "market_value": 166965788.62,
+      "sector": ""
+    },
+    {
+      "ticker": "DXC",
+      "name": "DXC TECHNOLOGY CO COMMON STOCK USD.01",
+      "identifier": "23355L106",
+      "pct_of_fund": 0.54,
+      "quantity": 11797036.0,
+      "market_value": 166456177.96,
+      "sector": ""
+    },
+    {
+      "ticker": "NE",
+      "name": "NOBLE CORP PLC COMMON STOCK USD.00001",
+      "identifier": "G65431127",
+      "pct_of_fund": 0.54,
+      "quantity": 4000602.0,
+      "market_value": 165944970.96,
       "sector": ""
     },
     {
@@ -727,17 +736,8 @@
       "name": "NOV INC COMMON STOCK USD.01",
       "identifier": "62955J103",
       "pct_of_fund": 0.53,
-      "quantity": 9184287.0,
-      "market_value": 163572151.47,
-      "sector": ""
-    },
-    {
-      "ticker": "PTEN",
-      "name": "PATTERSON UTI ENERGY INC COMMON STOCK USD.01",
-      "identifier": "703481101",
-      "pct_of_fund": 0.53,
-      "quantity": 15221220.0,
-      "market_value": 161953780.8,
+      "quantity": 9210181.0,
+      "market_value": 164033323.61,
       "sector": ""
     },
     {
@@ -745,44 +745,26 @@
       "name": "GENTEX CORP COMMON STOCK USD.06",
       "identifier": "371901109",
       "pct_of_fund": 0.52,
-      "quantity": 8149250.0,
-      "market_value": 160458732.5,
-      "sector": ""
-    },
-    {
-      "ticker": "RDN",
-      "name": "RADIAN GROUP INC COMMON STOCK USD.001",
-      "identifier": "750236101",
-      "pct_of_fund": 0.52,
-      "quantity": 4288006.0,
-      "market_value": 158784862.18,
-      "sector": ""
-    },
-    {
-      "ticker": "VSAT",
-      "name": "VIASAT INC COMMON STOCK USD.0001",
-      "identifier": "92552V100",
-      "pct_of_fund": 0.51,
-      "quantity": 2460842.0,
-      "market_value": 158330574.28,
-      "sector": ""
-    },
-    {
-      "ticker": "MTG",
-      "name": "MGIC INVESTMENT CORP COMMON STOCK USD1.0",
-      "identifier": "552848103",
-      "pct_of_fund": 0.51,
-      "quantity": 6018064.0,
-      "market_value": 158214902.56,
+      "quantity": 8155806.0,
+      "market_value": 161974307.16,
       "sector": ""
     },
     {
       "ticker": "ARCB",
       "name": "ARCBEST CORP COMMON STOCK USD.01",
       "identifier": "03937C105",
+      "pct_of_fund": 0.52,
+      "quantity": 1280238.0,
+      "market_value": 161630047.5,
+      "sector": ""
+    },
+    {
+      "ticker": "RDN",
+      "name": "RADIAN GROUP INC COMMON STOCK USD.001",
+      "identifier": "750236101",
       "pct_of_fund": 0.51,
-      "quantity": 1278654.0,
-      "market_value": 158041634.4,
+      "quantity": 4290778.0,
+      "market_value": 158973324.9,
       "sector": ""
     },
     {
@@ -791,16 +773,25 @@
       "identifier": "94708K103",
       "pct_of_fund": 0.51,
       "quantity": 1880460.0,
-      "market_value": 157074823.8,
+      "market_value": 158052663.0,
       "sector": ""
     },
     {
-      "ticker": "CAKE",
-      "name": "CHEESECAKE FACTORY INC/THE COMMON STOCK USD.01",
-      "identifier": "163072101",
+      "ticker": "MTG",
+      "name": "MGIC INVESTMENT CORP COMMON STOCK USD1.0",
+      "identifier": "552848103",
       "pct_of_fund": 0.51,
-      "quantity": 1651366.0,
-      "market_value": 155575190.86,
+      "quantity": 6025280.0,
+      "market_value": 157982841.6,
+      "sector": ""
+    },
+    {
+      "ticker": "VSAT",
+      "name": "VIASAT INC COMMON STOCK USD.0001",
+      "identifier": "92552V100",
+      "pct_of_fund": 0.51,
+      "quantity": 2460842.0,
+      "market_value": 157297020.64,
       "sector": ""
     },
     {
@@ -808,8 +799,17 @@
       "name": "BANK OZK COMMON STOCK",
       "identifier": "06417N103",
       "pct_of_fund": 0.5,
-      "quantity": 3555721.0,
-      "market_value": 154904985.37,
+      "quantity": 3557481.0,
+      "market_value": 155888817.42,
+      "sector": ""
+    },
+    {
+      "ticker": "CAKE",
+      "name": "CHEESECAKE FACTORY INC/THE COMMON STOCK USD.01",
+      "identifier": "163072101",
+      "pct_of_fund": 0.5,
+      "quantity": 1654028.0,
+      "market_value": 154386973.52,
       "sector": ""
     },
     {
@@ -818,16 +818,7 @@
       "identifier": "G5509L101",
       "pct_of_fund": 0.5,
       "quantity": 1596592.0,
-      "market_value": 153687945.92,
-      "sector": ""
-    },
-    {
-      "ticker": "CHRD",
-      "name": "CHORD ENERGY CORP COMMON STOCK",
-      "identifier": "674215207",
-      "pct_of_fund": 0.49,
-      "quantity": 1219335.0,
-      "market_value": 152294941.5,
+      "market_value": 154294650.88,
       "sector": ""
     },
     {
@@ -835,8 +826,26 @@
       "name": "BRUNSWICK CORP COMMON STOCK USD.75",
       "identifier": "117043109",
       "pct_of_fund": 0.49,
-      "quantity": 2163878.0,
-      "market_value": 150779019.04,
+      "quantity": 2166914.0,
+      "market_value": 153352503.78,
+      "sector": ""
+    },
+    {
+      "ticker": "CHRD",
+      "name": "CHORD ENERGY CORP COMMON STOCK",
+      "identifier": "674215207",
+      "pct_of_fund": 0.49,
+      "quantity": 1226485.0,
+      "market_value": 152574734.0,
+      "sector": ""
+    },
+    {
+      "ticker": "MTDR",
+      "name": "MATADOR RESOURCES CO COMMON STOCK USD.01",
+      "identifier": "576485205",
+      "pct_of_fund": 0.48,
+      "quantity": 3328018.0,
+      "market_value": 148995365.86,
       "sector": ""
     },
     {
@@ -845,16 +854,7 @@
       "identifier": "410867105",
       "pct_of_fund": 0.48,
       "quantity": 659104.0,
-      "market_value": 148838865.28,
-      "sector": ""
-    },
-    {
-      "ticker": "MTDR",
-      "name": "MATADOR RESOURCES CO COMMON STOCK USD.01",
-      "identifier": "576485205",
-      "pct_of_fund": 0.48,
-      "quantity": 3315082.0,
-      "market_value": 148349919.5,
+      "market_value": 148588405.76,
       "sector": ""
     },
     {
@@ -862,8 +862,8 @@
       "name": "AXOS FINANCIAL INC COMMON STOCK USD.01",
       "identifier": "05465C100",
       "pct_of_fund": 0.47,
-      "quantity": 1817811.0,
-      "market_value": 143843384.43,
+      "quantity": 1819483.0,
+      "market_value": 146341017.69,
       "sector": ""
     },
     {
@@ -871,8 +871,8 @@
       "name": "ACADEMY SPORTS + OUTDOORS IN COMMON STOCK USD.01",
       "identifier": "00402L107",
       "pct_of_fund": 0.47,
-      "quantity": 2522040.0,
-      "market_value": 143655398.4,
+      "quantity": 2525846.0,
+      "market_value": 145008818.86,
       "sector": ""
     },
     {
@@ -880,26 +880,26 @@
       "name": "PAR PACIFIC HOLDINGS INC COMMON STOCK USD.01",
       "identifier": "69888T207",
       "pct_of_fund": 0.46,
-      "quantity": 2197309.0,
-      "market_value": 142429569.38,
+      "quantity": 2200719.0,
+      "market_value": 141550246.08,
       "sector": ""
     },
     {
       "ticker": "KMX",
       "name": "CARMAX INC COMMON STOCK USD.5",
       "identifier": "143130102",
-      "pct_of_fund": 0.45,
+      "pct_of_fund": 0.46,
       "quantity": 2367337.0,
-      "market_value": 139814923.22,
+      "market_value": 141519405.86,
       "sector": ""
     },
     {
       "ticker": "URBN",
       "name": "URBAN OUTFITTERS INC COMMON STOCK USD.0001",
       "identifier": "917047102",
-      "pct_of_fund": 0.45,
-      "quantity": 2065041.0,
-      "market_value": 139121812.17,
+      "pct_of_fund": 0.46,
+      "quantity": 2068121.0,
+      "market_value": 141480157.61,
       "sector": ""
     }
   ]

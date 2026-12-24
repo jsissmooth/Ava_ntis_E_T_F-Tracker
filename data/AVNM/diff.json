@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "ticker": "AVNM",
-  "prior_date": "2026-12-22",
+  "prior_date": "2026-12-23",
   "diff": [
     {
       "ticker": "--",
@@ -9,13 +9,13 @@
       "identifier": "999USDZ92",
       "sector": "",
       "status": "changed",
-      "quantity_today": 19303.0,
-      "quantity_prior": -6248535.0,
-      "quantity_pct_change": -100.3089,
+      "quantity_today": 13047.0,
+      "quantity_prior": 19303.0,
+      "quantity_pct_change": -32.4095,
       "pct_of_fund_today": 0,
-      "pct_of_fund_prior": -0.63,
-      "pct_of_fund_change": 0.63,
-      "market_value_today": 19302.86
+      "pct_of_fund_prior": 0,
+      "pct_of_fund_change": 0,
+      "market_value_today": 13047.32
     },
     {
       "ticker": "AVDE",
@@ -23,13 +23,13 @@
       "identifier": "025072703",
       "sector": "",
       "status": "changed",
-      "quantity_today": 4753969.0,
-      "quantity_prior": 4718895.0,
-      "quantity_pct_change": 0.7433,
-      "pct_of_fund_today": 40.75,
-      "pct_of_fund_prior": 40.61,
-      "pct_of_fund_change": 0.14,
-      "market_value_today": 405608635.08
+      "quantity_today": 4777889.0,
+      "quantity_prior": 4753969.0,
+      "quantity_pct_change": 0.5032,
+      "pct_of_fund_today": 40.79,
+      "pct_of_fund_prior": 40.75,
+      "pct_of_fund_change": 0.04,
+      "market_value_today": 410086212.87
     },
     {
       "ticker": "AVDS",
@@ -37,13 +37,13 @@
       "identifier": "025072190",
       "sector": "",
       "status": "changed",
-      "quantity_today": 452145.0,
-      "quantity_prior": 448117.0,
-      "quantity_pct_change": 0.8989,
+      "quantity_today": 454901.0,
+      "quantity_prior": 452145.0,
+      "quantity_pct_change": 0.6095,
       "pct_of_fund_today": 3.33,
-      "pct_of_fund_prior": 3.32,
-      "pct_of_fund_change": 0.01,
-      "market_value_today": 33160314.3
+      "pct_of_fund_prior": 3.33,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 33521654.69
     },
     {
       "ticker": "AVDV",
@@ -51,13 +51,13 @@
       "identifier": "025072802",
       "sector": "",
       "status": "changed",
-      "quantity_today": 599926.0,
-      "quantity_prior": 596962.0,
-      "quantity_pct_change": 0.4965,
+      "quantity_today": 601928.0,
+      "quantity_prior": 599926.0,
+      "quantity_pct_change": 0.3337,
       "pct_of_fund_today": 6.05,
       "pct_of_fund_prior": 6.05,
       "pct_of_fund_change": 0.0,
-      "market_value_today": 60196574.84
+      "market_value_today": 60812785.84
     },
     {
       "ticker": "AVEE",
@@ -65,13 +65,13 @@
       "identifier": "025072141",
       "sector": "",
       "status": "changed",
-      "quantity_today": 386496.0,
-      "quantity_prior": 382848.0,
-      "quantity_pct_change": 0.9529,
+      "quantity_today": 389018.0,
+      "quantity_prior": 386496.0,
+      "quantity_pct_change": 0.6525,
       "pct_of_fund_today": 2.28,
-      "pct_of_fund_prior": 2.29,
-      "pct_of_fund_change": -0.01,
-      "market_value_today": 22691180.16
+      "pct_of_fund_prior": 2.28,
+      "pct_of_fund_change": 0.0,
+      "market_value_today": 22901489.66
     },
     {
       "ticker": "AVEM",
@@ -79,13 +79,13 @@
       "identifier": "025072604",
       "sector": "",
       "status": "changed",
-      "quantity_today": 2164727.0,
-      "quantity_prior": 2148767.0,
-      "quantity_pct_change": 0.7428,
-      "pct_of_fund_today": 17.48,
-      "pct_of_fund_prior": 17.7,
-      "pct_of_fund_change": -0.22,
-      "market_value_today": 174022403.53
+      "quantity_today": 2175803.0,
+      "quantity_prior": 2164727.0,
+      "quantity_pct_change": 0.5117,
+      "pct_of_fund_today": 17.5,
+      "pct_of_fund_prior": 17.48,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 175913672.55
     },
     {
       "ticker": "AVES",
@@ -93,13 +93,13 @@
       "identifier": "025072372",
       "sector": "",
       "status": "changed",
-      "quantity_today": 1613406.0,
-      "quantity_prior": 1602044.0,
-      "quantity_pct_change": 0.7092,
-      "pct_of_fund_today": 9.25,
-      "pct_of_fund_prior": 9.31,
-      "pct_of_fund_change": -0.06,
-      "market_value_today": 92060946.36
+      "quantity_today": 1621206.0,
+      "quantity_prior": 1613406.0,
+      "quantity_pct_change": 0.4834,
+      "pct_of_fund_today": 9.18,
+      "pct_of_fund_prior": 9.25,
+      "pct_of_fund_change": -0.07,
+      "market_value_today": 92327681.7
     },
     {
       "ticker": "AVIV",
@@ -107,13 +107,13 @@
       "identifier": "025072364",
       "sector": "",
       "status": "changed",
-      "quantity_today": 2715701.0,
-      "quantity_prior": 2695979.0,
-      "quantity_pct_change": 0.7315,
-      "pct_of_fund_today": 20.76,
-      "pct_of_fund_prior": 20.64,
-      "pct_of_fund_change": 0.12,
-      "market_value_today": 206637689.09
+      "quantity_today": 2729117.0,
+      "quantity_prior": 2715701.0,
+      "quantity_pct_change": 0.494,
+      "pct_of_fund_today": 20.78,
+      "pct_of_fund_prior": 20.76,
+      "pct_of_fund_change": 0.02,
+      "market_value_today": 208886615.18
     }
   ]
 }
